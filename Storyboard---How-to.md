@@ -7,14 +7,14 @@ The idea for the storyboard is inspired by Miksa, T., Neish, P., Walk, P., Raube
 * Read example the examples below.
 * Got to [Click to open an issue](https://github.com/valeria6856/EERAdata/issues) and click on new issue
 
-How to contribute?
+**How to contribute?**
 We would like to ask you to contribute to our repository by providing user stories. Please create one issue for user story.
 
 User stories are short, simple descriptions told from a perspective of a given stakeholder. They typically follow a simple template:
 
-As a < stakeholder >, I want < some goal > so that < some reason >.
+_As a < stakeholder >, I want < some goal > so that < some reason >._
 
-For example:
+**For example:**
 
 As an energy researcher, I want to have access to data I can trust, so that the papers I write when reusing them are not wrong.
 
@@ -24,7 +24,7 @@ As a researcher cleaning data, I want to be credited for my work, so that I can 
 
 As a user of data, I want to know where they are coming from, so that I am sure I can trust them.
 
-Please:
+**Please:**
 
 formulate the user stories following the template from above provide as much context as possible in your description, together with links to relevant resources specify which systems and services use or provide this information indicate to which topic of FAIR and open data the user story applies to.
 
