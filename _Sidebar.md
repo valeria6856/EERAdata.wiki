@@ -1,2 +1,5 @@
-* [WS 1 notes](https://github.com/valeria6856/EERAdata/wiki/Workshop-1)
+* [Notes WS1](https://github.com/valeria6856/EERAdata/wiki/Workshop-1)
 * [Notes UC1](https://github.com/valeria6856/EERAdata/wiki/Notes-UC1)
+* [Notes UC2](https://github.com/valeria6856/EERAdata/wiki/Notes-UC2)
+* [Notes UC3](https://github.com/valeria6856/EERAdata/wiki/Notes-UC3)
+* [Notes UC4](https://github.com/valeria6856/EERAdata/wiki/Notes-UC4)
