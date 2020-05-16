@@ -2,7 +2,7 @@ Welcome to the EERAdata wiki!
 
 This wiki is part of the series of community workshops in EERAdata to support the FAIRifcation and opening of low carbon energy research data.
 
-1. Workshop "FAIR principles and METADATA"
+[Notes](https://github.com/valeria6856/EERAdata/wiki/Workshop-1) "FAIR principles and METADATA"
 2. Workshop "FAIR and Open energy metadata"
 3. Workshop "FAIRification put into practice"
 4. Workshop "Supporting technologies for FAIRification"
