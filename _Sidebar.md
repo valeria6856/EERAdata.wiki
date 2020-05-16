@@ -1,5 +1,6 @@
 * [Home](https://github.com/valeria6856/EERAdata/wiki)
 * [Storyboard](https://github.com/valeria6856/EERAdata/projects/1)
+* [How to add a story](https://github.com/valeria6856/EERAdata/wiki/Storyboard---How-to)
 * [Add new issue](https://github.com/valeria6856/EERAdata/issues)
 * [Notes WS1](https://github.com/valeria6856/EERAdata/wiki/Workshop-1)
 * [Notes UC1](https://github.com/valeria6856/EERAdata/wiki/Notes-UC1)
