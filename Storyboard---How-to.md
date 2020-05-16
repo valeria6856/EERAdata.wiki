@@ -32,7 +32,7 @@ Once new issues are submitted, we will assign labels to help us categorise and g
 
 We have added an example to give a sense of the kind of contributions you might make.
 
-# Labels for classification of user stories
+# Labels for classifying user stories
 The labeling scheme uses labels with colors. Labels with the same color belong in a common 'vocabulary'.
 
 UPDATE
