@@ -9,13 +9,13 @@ OBJECTIVE
 * Discuss top-level metadata adhering to FAIR/O principles (use-case- and domain-specific),
 * Learn about the FAIRification of Data Management Plans (DMP).
 
-# Notes from day 1
+## # Notes from day 1
 Text
 
-# Notes from day 2
+## # Notes from day 2
 Text
 
-# Notes from day 3
+## # Notes from day 3
 Text
 
 
