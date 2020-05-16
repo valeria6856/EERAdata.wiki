@@ -4,8 +4,33 @@ Creating a storyboard displaying why different stakeholders are interested in FA
 The idea for the storyboard is inspired by Miksa, T., Neish, P., Walk, P., Rauber, A.: Defining requirements for machine-actionable Data Management Plans. See also: https://github.com/RDA-DMP-Common/user-stories/projects/2. (preprint) (Jun 2018), https://doi.org/10.5281/zenodo.1266211.
 
 # How to create a new story
-* Read example:
+* Read example the examples below.
 * Got to [Click to open an issue](https://github.com/valeria6856/EERAdata/issues) and click on new issue
+
+How to contribute?
+We would like to ask you to contribute to our repository by providing user stories. Please create one issue for user story.
+
+User stories are short, simple descriptions told from a perspective of a given stakeholder. They typically follow a simple template:
+
+As a < stakeholder >, I want < some goal > so that < some reason >.
+
+For example:
+
+As an energy researcher, I want to have access to data I can trust, so that the papers I write when reusing them are not wrong.
+
+As an energy researcher, I want to minimize time I spent on cleaning data, so that I have more time to write papers.
+
+As a researcher cleaning data, I want to be credited for my work, so that I can find a next job.
+
+As a user of data, I want to know where they are coming from, so that I am sure I can trust them.
+
+Please:
+
+formulate the user stories following the template from above provide as much context as possible in your description, together with links to relevant resources specify which systems and services use or provide this information indicate to which topic of FAIR and open data the user story applies to.
+
+Once new issues are submitted, we will assign labels to help us categorise and group the contributions.
+
+We have added an example to give a sense of the kind of contributions you might make.
 
 # Labels for classification of user stories
 The labeling scheme uses labels with colors. Labels with the same color belong in a common 'vocabulary'.
