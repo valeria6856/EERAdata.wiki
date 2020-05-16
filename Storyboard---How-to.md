@@ -4,7 +4,7 @@ Creating a storyboard displaying why different stakeholders are interested in FA
 The idea for the storyboard is inspired by Miksa, T., Neish, P., Walk, P., Rauber, A.: Defining requirements for machine-actionable Data Management Plans. See also: https://github.com/RDA-DMP-Common/user-stories/projects/2. (preprint) (Jun 2018), https://doi.org/10.5281/zenodo.1266211.
 
 # How to create a new story
-* Read example the examples below.
+* Read the examples below.
 * Got to [Click to open an issue](https://github.com/valeria6856/EERAdata/issues) and click on new issue
 
 **How to contribute?**
